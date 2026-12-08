@@ -46,6 +46,7 @@ export default function PeopleRoutes(app) {
   };
 
   app.get("/api/courses/:cid/people", findPeopleForCourse);
+  app.get("/api/courses/:cid/users", findPeopleForCourse);
   app.post("/api/courses/:cid/people", createPersonInCourse);
   app.put("/api/people/:pid", updatePerson);
   app.delete("/api/people/:pid", deletePerson);
