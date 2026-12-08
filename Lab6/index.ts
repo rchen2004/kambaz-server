@@ -4,7 +4,7 @@ import TodoRoutes from "./todos";
 export default function Lab6(app) {
   TodoRoutes(app);
   // reports connection status only; never send the connection string itself
-  app.get("/lab6/connection", (req, res) => {
+  app.get("/lab6/status", (req, res) => {
     if (!process.env.DATABASE_CONNECTION_STRING) {
       res.json({
         mongo: false,
